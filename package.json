@@ -1,0 +1,10 @@
+{
+  "name": "game-7-cards-collectibles",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Game 7 Cards & Collectibles — St. Cloud MN website (websites lane template v2)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

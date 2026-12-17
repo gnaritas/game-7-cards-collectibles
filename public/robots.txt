@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://game-7-cards-collectibles-demo.up.railway.app/sitemap.xml
